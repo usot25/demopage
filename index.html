@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>custom cookies & links</title>
+    <link rel="icon" type="image/png" href="https://www.google.com/s2/favicons?domain=https://www.onetrust.com/" />
+    <!-- <link rel="stylesheet" href="./styles.css"> -->
+
+    <script>
+
+        document.cookie = "username=User123";
+        //   A simple key-value cookie.
+
+        document.cookie = "userId=12345; path=/; max-age=3600";
+        //   Defines how long the cookie should live.
+
+        document.cookie = "expireTest=yes; path=/; expires=Fri, 01 Jan 2027 12:00:00 GMT";
+        // Expiry cookie
+
+        document.cookie = "sessionToken=xyz; secure; path=/";
+        // Only sent over HTTPS connections.
+
+
+    </script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXG5QCW6" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <h2>cookie & embeds links</h2>
+
+    <!-- YouTube Embed -->
+    <h2>youtube video</h2>
+    <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/DiAgCihHW58" title="YouTube video"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe> -->
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/JeFPvUehQ-E"
+        title="YouTube video" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <!-- Vimeo Embed -->
+    <h2>vimeo video</h2>
+    <iframe src="https://player.vimeo.com/video/79419001" width="560" height="315" frameborder="0"
+        allow="autoplay; fullscreen; picture-in-picture" allowfullscreen>
+    </iframe>
+
+    <!-- Example of another 3rd-party embed (e.g., Twitter) -->
+
+    <h2>twitter embed</h2>
+    <blockquote class="twitter-tweet" data-media-max-width="560">
+        <p lang="en" dir="ltr">📣 registration is open for <a
+                href="https://twitter.com/hashtag/TrustWeek?src=hash&amp;ref_src=twsrc%5Etfw">#trustweek</a> 2025 on
+            tour!<br><br>our flagship event is where forward-thinking teams get in the loop on ai, data, and what’s
+            next.<br><br>🗓️ new york | september 9<br>🗓️ san francisco | september 30<br>🗓️ amsterdam | october
+            21<br><br>register now: <a href="https://t.co/D7w66lGSkx">https://t.co/D7w66lGSkx</a> <a
+                href="https://t.co/dCSMlZBxU6">pic.twitter.com/dCSMlZBxU6</a></p>&mdash; onetrust (@onetrust) <a
+            href="https://twitter.com/OneTrust/status/1940032855947579780?ref_src=twsrc%5Etfw">july 1, 2025</a>
+    </blockquote>
+    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
